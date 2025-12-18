@@ -1,0 +1,381 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    gap: 2vh;
+}
+header{
+    padding-top: 0.5vh;
+    position: sticky;
+    top: 0.5vh;
+    z-index: 3;
+    place-self: center;
+}
+nav{
+    border-radius: 1.5rem;
+    background-color: #0E3386;
+    padding: 1.5rem 2rem;
+    overflow: hidden;
+    border: solid #00BFFF;
+}
+i{
+    aspect-ratio: 1/1;
+    font-size: 20px;
+    color: white;
+    height: 15px;
+    transition: color 0.2s;
+}
+nav p{
+    font: bold;
+}
+nav ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 3vw;
+    list-style: none;
+}
+a{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none;
+    gap: 5vh;
+    color: white;
+    position: relative;
+    top: 15px;
+    transition: color 0.5s, top 0.5s;
+}
+.texte{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1vh;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+.ligne{
+    border: solid 2px #FF0000;
+    border-radius: 3px;
+    width: 0px;
+    transition: width 0.5s;
+}
+a:hover {
+    color: #FF0000;
+    position: relative;
+    top: 0;
+}
+a:hover .texte{
+    opacity: 1;
+}
+a:hover .ligne{
+    width: 2.5vw;
+}
+a:hover i{
+    color: #ED1C24;
+}
+
+#acceuil{
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo{
+    width: 20vw;
+}
+
+/**/
+.logoContainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 30vw;
+    position: absolute;
+    z-index: 2;
+    border-radius: 50%;
+}
+.logo{
+    border-radius: 50%;
+    width: 30vw;
+    transition: all 0.7s;
+}
+.imgAcceuil{
+    height: 65vh;
+    border-radius: 20px;
+}
+.presentation{
+    background-color: #0E3386;
+    border-radius: 20px;
+    padding: 2vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1vw;
+    color: white;
+    position: absolute;
+    width: 30vw;
+    height: 30vw;
+    border-radius: 50%;
+    overflow: hidden;
+    opacity: 0;
+    transition: all 0.7s;
+}
+.presentation h2{
+    font-size: 40px;
+}
+h2 span{
+    color: #FF0000;
+}
+.presentation section{
+    display: flex;
+    flex-direction: column;
+    gap: 3vh;
+}
+.logoContainer:hover .logo{
+    transform: scale(0);
+    opacity: 0;
+}
+.logoContainer:hover + .presentation{
+    width: auto;
+    height: auto;
+    overflow: visible;
+    border-radius: 20px;
+    opacity: 1;
+}
+.presentation:hover + .logo{
+    transform: scale(0);
+    opacity: 0;
+}
+
+#menu{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-block: 3vh;
+    background-color: #FEBE10;
+    margin: 2vh;
+    margin-top: 3vh;
+    border-radius: 20px;
+    gap: 2vh;
+}
+#menu ul{
+    list-style: none;
+}
+#menu li div{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 5vw;
+}
+#menu section{
+    display: flex;
+    flex-direction: flex;
+    border-radius: 20px;
+    align-items: center;
+    color: white;
+    gap: 2vw;
+}
+#menu section div{
+    padding: 1vh;
+    background-color: #0E3386;
+    border-radius: 20px;
+    position: static;
+    top: 0;
+    transition: all 0.5s;
+    box-shadow: 0px 0px 20px rgb(95, 95, 95);
+}
+#menu section div:hover{
+    position: relative;
+    top: -1.5vh;
+}
+#menu section h4{
+    font-size: 30px;
+}
+#menu ul{
+    display: flex;
+    flex-direction: column;
+    gap: 1vh;
+}
+#menu img{
+    width: 25vw;
+    border-radius: 20px;
+}
+
+#location{
+    padding-block: 3vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2vw;
+}
+iframe{
+    border-radius: 20px;
+}
+.plusFrequentes{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 5vh;
+    align-items: center;
+}
+.plusFrequentes section{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 3vw;
+}
+.plusFrequentes img{
+    width: 20vw;
+    object-fit: cover;
+    border-radius: 20px;
+    overflow: hidden;
+}
+.plusFrequentes div{
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    transition: all 1s;
+}
+
+.plusFrequentes div div{
+    background-color: white;
+    width: 100%;
+    padding: 1vh;
+    border-radius: 0px 0px 20px 20px;
+    opacity: 0.8;
+    color: #0E3386;
+}
+h3 span{
+    color: #FF0000;
+}
+.lieu1{
+    height: 50vh;
+    width: 20vw;
+    border-radius: 20px;
+    box-shadow: 0px 0px 10px grey;
+    background-image: url('../assets/foodcourt.jpg');
+    background-size: cover;
+    transition: all 0.2s;
+    position: static;
+    top: 0;
+}
+.lieu2{
+    height: 50vh;
+    width: 20vw;
+    border-radius: 20px;
+    box-shadow: 0px 0px 10px grey;
+    background-image: url('../assets/urbania.jpg');
+    background-size: cover;
+    transition: all 0.2s;
+    position: static;
+    top: 0;
+}
+.lieu3{
+    height: 50vh;
+    width: 20vw;
+    border-radius: 20px;
+    box-shadow: 0px 0px 10px grey;
+    background-image: url('../assets/bypass.jpg');
+    background-size: cover;
+    transition: all 0.2s;
+    position: static;
+    top: 0;
+}
+.plusFrequentes h2{
+    color: #0E3386;
+}
+
+.lieu1:hover{
+    position: relative;
+    top: -2vh;
+}
+.lieu2:hover{
+    position: relative;
+    top: -2vh;
+}
+.lieu3:hover{
+    position: relative;
+    top: -2vh;
+}
+
+
+footer{
+    color: white;
+    background-color: #0E3386;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-block: 10vh;
+    padding-inline: 5vw;
+    font-size: 16px;
+}
+footer section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3vh;
+}
+footer h4{
+    text-align: center;
+    font-size: 20px;
+}
+footer ul{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 3vh;
+}
+footer li{
+    display: flex;
+    flex-direction: row;
+    gap: 2vh;
+    align-items: center;
+    padding: 1vh;
+}
+footer i{
+    font-size: 25px;
+}
+.email{
+    display: flex;
+    flex-direction: row;
+    gap: 2vh;
+    align-items: center;
+}
+textarea{
+    padding: 1vh;
+    border: none;
+    outline: none;
+    border-radius: 3px;
+}
+.buttons{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    gap: 2vh;
+}
+button{
+    padding: 1vh;
+    border: none;
+    background-color: #FF0000;
+    color: white;
+    border-radius: 3px;
+    width: 100%;
+    font: bold;
+    transition: transform 0.5s;
+}
+button:hover{
+    transform: scale(1.1);
+}
